@@ -21,3 +21,11 @@ abc * 3
 #Result
 abcabcabc
 ```
+
+### For/While
+```
+#print hi X3
+msg = "hi"
+for i in range(3):
+  print(msg)
+```
