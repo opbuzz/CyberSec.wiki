@@ -29,3 +29,4 @@ msg = "hi"
 for i in range(3):
   print(msg)
 ```
+Can use break to exit any look
