@@ -22,6 +22,14 @@ abc * 3
 abcabcabc
 ```
 
+### String functions
+
+```
+.find() # Finds the leftmost char in a string
+.strip() # removes all whitespaces
+.
+```
+
 ### For/While
 ```
 #print hi X3
