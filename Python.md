@@ -8,7 +8,7 @@ Def foo(Var1,Var2...Var3 = DeFualtVAlue):
 num1,num2 = foo(var1,var2)
 ````
 
-### Strings
+## Strings
 Strings can be multiplied 
 ```
 abc * 3
@@ -19,9 +19,11 @@ abcabcabc
 ### String functions
 
 ```
-.find() # Finds the leftmost char in a string
+.find()  # Finds the leftmost char in a string
 .strip() # removes all whitespaces
-.
+.upper() # Transform all to all uppercase
+.lower() # Transform all to all lowercase
+.title() # Capitalize only the first letter of each string
 ```
 
 ### For/While
