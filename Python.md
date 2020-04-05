@@ -1,10 +1,4 @@
 
-
-### Syntax
-```
-# - Remark
-```
-
 ### Functions
 ```
 Def foo(Var1,Var2...Var3 = DeFualtVAlue):
