@@ -34,3 +34,10 @@ for i in range(3):
   print(msg)
 ```
 Can use break to exit any look
+
+### Moduls
+```
+import ModuleName  #The entire module
+import FunctionName from ModuleName # Just one function from a module
+import ModuleName as LocalModuleName # Alias
+
