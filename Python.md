@@ -41,3 +41,10 @@ import ModuleName  #The entire module
 import FunctionName from ModuleName # Just one function from a module
 import ModuleName as LocalModuleName # Alias
 
+### Dictionary
+```
+EmptyDictionary = {}
+dic = {key : vakue}
+dic.update({})
+```
+* Values can be overwritten
