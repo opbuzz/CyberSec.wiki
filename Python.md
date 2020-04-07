@@ -40,7 +40,7 @@ Can use break to exit any look
 import ModuleName  #The entire module
 import FunctionName from ModuleName # Just one function from a module
 import ModuleName as LocalModuleName # Alias
-
+```
 ### Dictionary
 ```
 EmptyDictionary = {}
