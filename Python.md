@@ -51,3 +51,7 @@ dic.update({})
 ```
 dic["key"] = newValue
 ```
+* Assigning using ZIP
+```
+dic = {key:value for key, value in zip(list1, list2)}
+```
