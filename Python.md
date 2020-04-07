@@ -48,3 +48,6 @@ dic = {key : vakue}
 dic.update({})
 ```
 * Values can be overwritten
+```
+dic["key"] = newValue
+```
