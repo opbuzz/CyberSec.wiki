@@ -55,3 +55,7 @@ dic["key"] = newValue
 ```
 dic = {key:value for key, value in zip(list1, list2)}
 ```
+* Delete a key
+```
+dic.pop()
+```
