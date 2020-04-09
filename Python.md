@@ -59,3 +59,12 @@ dic = {key:value for key, value in zip(list1, list2)}
 ```
 dic.pop()
 ```
+```
+hasattr
+getattr()
+```
+### File
+```
+.readline()
+.readlines()
+```
